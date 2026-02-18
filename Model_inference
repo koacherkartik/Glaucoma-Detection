@@ -1,0 +1,4 @@
+from services.prediction_service import predict_image
+
+label, confidence = predict_image("sample_fundus.jpg")
+print(f"Prediction: {label}, Confidence: {confidence}")
